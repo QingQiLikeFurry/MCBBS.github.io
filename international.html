@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>国际版选择 - 我的世界论坛</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        header {
+            background-color: #1e88e5;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        
+        .logo h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .qq-group {
+            background-color: #ffdc00;
+            color: #000;
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.3rem;
+            margin-top: 0.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .qq-group:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+        }
+        
+        nav {
+            background-color: #37474f;
+            padding: 0.5rem 0;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        
+        nav a:hover {
+            color: #1e88e5;
+        }
+        
+        main {
+            flex: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        section {
+            background-color: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0.5rem;
+            min-width: 150px;
+        }
+        
+        .btn.primary {
+            background-color: #1e88e5;
+            color: white;
+        }
+        
+        .btn.primary:hover {
+            background-color: #1976d2;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .btn.secondary {
+            background-color: #4caf50;
+            color: white;
+        }
+        
+        .btn.secondary:hover {
+            background-color: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .btn.warning {
+            background-color: #ff9800;
+            color: white;
+        }
+        
+        .btn.warning:hover {
+            background-color: #e68900;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .btn.danger {
+            background-color: #f44336;
+            color: white;
+        }
+        
+        .btn.danger:hover {
+            background-color: #da190b;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .version-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-top: 1rem;
+            color: #1e88e5;
+            text-decoration: none;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        footer {
+            background-color: #37474f;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            margin-top: auto;
+        }
+        
+        footer a {
+            color: #1e88e5;
+            text-decoration: none;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .version-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+                <h1>国际版选择</h1>
+                <p>请选择您的游戏类型</p>
+                <div class="qq-group">
+                    <strong>加入我们的QQ群：980037551</strong>
+                </div>
+            </div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">首页</a></li>
+            <li><a href="hall_of_fame.html">名人堂</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section>
+            <h2>国际版玩家，请选择您的游戏类型</h2>
+            <div class="version-buttons">
+                <button class="btn secondary" onclick="window.location.href='java_edition.html'">Java版</button>
+                <button class="btn warning" onclick="window.location.href='bedrock_edition.html'">基岩版</button>
+            </div>
+            <a href="index.html" class="back-link">返回首页</a>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2024 我的世界论坛 | MCBBS</p>
+        <p><a href="hall_of_fame.html">名人堂</a></p>
+    </footer>
+    
+    <script>
+        // 初始化本地存储
+        if (!localStorage.getItem('userPoints')) {
+            localStorage.setItem('userPoints', '0');
+        }
+    </script>
+</body>
+</html>
